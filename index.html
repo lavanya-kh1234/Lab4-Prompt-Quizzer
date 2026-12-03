@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prompt Quizzer</title>
+
+    <!-- External CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Prompt Quizzer</h1>
+        <p>A JavaScript Based Interactive Quiz Game</p>
+        <p>Learn, Think and Test Your Knowledge</p>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#objective">Objective</a>
+        <a href="#instructions">Instructions</a>
+        <a href="#features">Features</a>
+        <a href="#score">Scoring</a>
+        <a href="#technology">Technologies</a>
+        <a href="#start">Play Again</a>
+    </nav>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>Welcome to Prompt Quizzer</h2>
+
+        <p>
+            Prompt Quizzer is a simple interactive quiz game
+            developed using HTML, CSS and JavaScript.
+        </p>
+
+        <p>
+            This quiz helps users test their basic knowledge
+            through five questions from different subjects.
+        </p>
+
+        <p>
+            The quiz starts automatically when the webpage
+            is opened in a web browser.
+        </p>
+    </section>
+
+    <!-- Objective Section -->
+    <section id="objective">
+        <h2>Project Objective</h2>
+
+        <p>
+            The main objective of this project is to understand
+            basic JavaScript concepts through an interactive quiz.
+        </p>
+
+        <p>
+            It demonstrates arrays, objects, functions, loops,
+            conditional statements and user input handling.
+        </p>
+
+        <p>
+            This project also demonstrates the integration
+            of HTML, external CSS and external JavaScript.
+        </p>
+    </section>
+
+    <!-- Instructions Section -->
+    <section id="instructions">
+        <h2>Quiz Instructions</h2>
+
+        <ol>
+            <li>The quiz starts automatically.</li>
+            <li>The quiz contains five questions.</li>
+            <li>Read each question carefully.</li>
+            <li>Enter your answer in the prompt box.</li>
+            <li>Each correct answer carries one mark.</li>
+            <li>There is no negative marking.</li>
+            <li>Feedback is displayed after every answer.</li>
+            <li>The final score is displayed at the end.</li>
+            <li>Click Play Again to restart the quiz.</li>
+        </ol>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features">
+        <h2>Quiz Features</h2>
+
+        <ul>
+            <li>Simple and user-friendly interface.</li>
+            <li>Automatic quiz execution.</li>
+            <li>Five general knowledge and academic questions.</li>
+            <li>Immediate feedback for every answer.</li>
+            <li>Case-insensitive answer checking.</li>
+            <li>Automatic removal of extra spaces.</li>
+            <li>Handling of cancelled inputs.</li>
+            <li>Automatic score calculation.</li>
+            <li>Interactive Play Again button.</li>
+            <li>Multiple quiz attempts without refreshing.</li>
+        </ul>
+    </section>
+
+    <!-- Scoring Section -->
+    <section id="score">
+        <h2>Scoring System</h2>
+
+        <p>
+            The score is calculated according to the number
+            of correct answers given by the user.
+        </p>
+
+        <table>
+            <tr>
+                <th>Answer Type</th>
+                <th>Marks</th>
+            </tr>
+
+            <tr>
+                <td>Correct Answer</td>
+                <td>+1</td>
+            </tr>
+
+            <tr>
+                <td>Incorrect Answer</td>
+                <td>0</td>
+            </tr>
+
+            <tr>
+                <td>Skipped Answer</td>
+                <td>0</td>
+            </tr>
+
+            <tr>
+                <td>Maximum Score</td>
+                <td>5</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Technologies Section -->
+    <section id="technology">
+        <h2>Technologies Used</h2>
+
+        <p>
+            <strong>HTML:</strong>
+            Provides the structure and content of the webpage.
+        </p>
+
+        <p>
+            <strong>CSS:</strong>
+            Provides colours, layout and webpage styling.
+        </p>
+
+        <p>
+            <strong>JavaScript:</strong>
+            Handles quiz questions, user input and scoring.
+        </p>
+
+        <p>
+            <strong>Visual Studio Code:</strong>
+            Used for writing and editing the project code.
+        </p>
+
+        <p>
+            <strong>GitHub:</strong>
+            Used for storing and sharing project files.
+        </p>
+    </section>
+
+    <!-- Replay Quiz Section -->
+    <section id="start" class="message">
+
+        <h2>Want to Play Again?</h2>
+
+        <p>
+            Completed your first attempt?
+        </p>
+
+        <p>
+            You can attempt the quiz again to improve your score.
+        </p>
+
+        <p>
+            Click the button below to restart the quiz.
+        </p>
+
+        <!-- Button to call JavaScript function -->
+        <button type="button" onclick="runQuiz()">
+            Play Again
+        </button>
+
+        <h3>Good Luck!</h3>
+
+        <p>Keep Learning, Keep Growing!</p>
+
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>Prompt Quizzer - Web Development I</p>
+        <p>Lab Assignment 4</p>
+        <p>Department of Computer Science and Engineering</p>
+        <p>K.R. Mangalam University</p>
+    </footer>
+
+    <!-- External JavaScript File -->
+    <script src="quiz.js"></script>
+
+</body>
+</html>
